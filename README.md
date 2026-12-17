@@ -1,6 +1,6 @@
 # Ender Restore (ER)
 
-Restoration and modernization of a Creality Ender 3 FDM printer using a BIGTREETECH SKR Mini E3 V3.0 controller, Marlin firmware, existing compatible HMI and Raspberry Pi 3 Model B+ as an optional OctoPrint host.
+Restoration and modernization of a Creality Ender 3 FDM printer using a BIGTREETECH SKR Mini E3 V3.0 controller, Marlin firmware, existing compatible HMI and Raspberry Pi 3 Model B+ as an OctoPrint host.
 
 ## Engineering areas
 - Structural and mechanical engineering: frame, Cartesian XYZ gantry, motion components and alternative V-slot structures.
@@ -21,14 +21,20 @@ Use the original Creality assembly manual, BOM, dimensioned drawings and STEP as
 
 Maintain original, inventory, restoration, engineering and procurement BOM views from a common master parts register. Record source URLs, revisions, licenses, quantities, condition, compatibility and procurement status. Prefer external links over duplicating third-party documentation; pin source revisions when establishing a tested baseline. Check licensing before redistributing files.
 
-## Proposed repository organization
-- `Docs/` — project specification, assembly manuals and reference register
-- `Mechanical/` — structural alternatives, drawings and CAD
-- `Electronics/` — controller, wiring and schematics
-- `BOM/` — master parts register and BOM views
-- `Firmware/` — Marlin configuration and build instructions
-- `Software/` — Raspberry Pi, OctoPrint and slicer setup
-- `Diagnostics/` — component tests and troubleshooting
-- `Testing/` — integration, calibration and acceptance tests
+## Project navigation
+- [Project specification](Docs/Project-Specification.md)
+- [External references](References.md)
+- [Master BOM guidance](BOM/README.md)
+- [Revision history](CHANGELOG.md)
 
-Project status: planning and hardware identification. Exact printer/HMI revision and manufacturer document revisions remain to be verified.
+## Directory structure
+- Docs/ — requirements
+- BOM/ — single master component register
+- Hardware/Structural/, Mechanical/, Electrical/, Electronics/ — engineering files
+- Software/Marlin/, RaspberryPi/ — configurations and original code
+- CAD/ — original project models
+- Diagnostics/ — component tests
+- Testing/ — verification and calibration
+- Images/ — project photographs
+
+Create directories as content becomes available. Store original project work and link to upstream resources. Project status: planning; exact printer and HMI revisions pending.
