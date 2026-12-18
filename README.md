@@ -38,3 +38,6 @@ Maintain original, inventory, restoration, engineering and procurement BOM views
 - Images/ — project photographs
 
 Create directories as content becomes available. Store original project work and link to upstream resources. Project status: planning; exact printer and HMI revisions pending.
+
+## Selected mechanical upgrade
+Creality official dual Z-axis kit, subject to printer compatibility verification. Both Z motors share the SKR Mini E3 V3.0 Z driver. See [project specification](Docs/Project-Specification.md) for integration requirements.
