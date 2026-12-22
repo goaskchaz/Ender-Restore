@@ -1,0 +1,14 @@
+Assembly ID,Component group,Description,Quantity,Status
+ER-130,Heated bed and carriage,Build surface heater thermistor and carriage,TBD,Inspect
+ER-140,Y drive,Stepper GT2 belt pulley and tensioner,TBD,Inspect
+ER-230,Z drive,Stepper and bracket,TBD,Inspect
+ER-330,X drive,Stepper GT2 belt pulley and tensioner,TBD,Inspect
+ER-340,Extruder,Bowden feeder and tubing,TBD,Inspect
+ER-350,Hotend,Heater block nozzle heatbreak heatsink cartridge and thermistor,TBD,Inspect
+ER-360,Cooling,Hotend and part cooling fans,TBD,Inspect
+ER-410,Power supply,24 VDC supply and mains enclosure,TBD,Inspect
+ER-420,Mainboard and enclosure,SKR Mini E3 V3.0 proposed replacement,TBD,Inspect
+ER-430,HMI,Existing LCD and ribbon subject to compatibility,TBD,Inspect
+ER-440,Wiring and connectors,Harnesses strain relief and terminals,TBD,Inspect
+ER-450,Limit switches and sensors,Axis endstops and sensor interfaces,TBD,Inspect
+ER-460,External host,Raspberry Pi 3 B+ with OctoPrint,TBD,Inspect
